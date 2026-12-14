@@ -1,4 +1,8 @@
 package kz.ektu.mwt.lab9.toleuzhanova.dina;
 
-public class InvalidRecordException {
+// строка файла не соответствует формату ФИО;группа;балл
+public class InvalidRecordException extends Exception {
+    public InvalidRecordException(String message) {
+        super(message);
+    }
 }
